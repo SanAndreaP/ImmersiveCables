@@ -1,0 +1,19 @@
+item.immersivewiring:wire_coil.fluix.name=Fluix Wire Coil
+item.immersivewiring:wire_coil.fluix_dense.name=Dense Fluix Wire Coil
+item.immersivewiring:wire_coil.quartz.name=Quartz Fiber Wire Coil
+item.immersivewiring:wire_coil.refined.name=Refined Fiber Wire Coil
+
+tile.immersivewiring:coil_block.0.name=Fluix Coil Block
+tile.immersivewiring:coil_block.1.name=Dense Fluix Coil Block
+tile.immersivewiring:coil_block.2.name=Quartz Fiber Coil Block
+tile.immersivewiring:coil_block.3.name=Refined Fiber Coil Block
+tile.immersivewiring:transformer_fluix.0.name=Fluix Transformer
+tile.immersivewiring:transformer_fluix.1.name=Dense Fluix Transformer
+tile.immersivewiring:transformer_fluix.name=Quartz Fiber Connector
+tile.immersivewiring:relay_fluix.0.name=Fluix Wire Relay
+tile.immersivewiring:relay_fluix.1.name=Dense Fluix Wire Relay
+tile.immersivewiring:connector_quartz.name=Quartz Fiber Connector
+tile.immersivewiring:transformer_refined.name=Refined Transformer
+tile.immersivewiring:relay_refined.name=Refined Relay
+
+itemGroup.immersivewiring=Immersive Cables

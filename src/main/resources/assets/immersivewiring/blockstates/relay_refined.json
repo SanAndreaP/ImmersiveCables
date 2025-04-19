@@ -1,0 +1,29 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "immersivewiring:relay_refined"
+    },
+    "facing=down": {
+      "model": "immersivewiring:relay_refined",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "immersivewiring:relay_refined",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "immersivewiring:relay_refined",
+      "x": -90
+    },
+    "facing=east": {
+      "model": "immersivewiring:relay_refined",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "immersivewiring:relay_refined",
+      "x": -90,
+      "y": 90
+    }
+  }
+}

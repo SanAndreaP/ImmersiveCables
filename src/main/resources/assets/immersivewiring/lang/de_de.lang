@@ -1,0 +1,18 @@
+item.immersivewiring:wire_coil.fluix.name=Fluix-Drahtrolle
+item.immersivewiring:wire_coil.fluix_dense.name=Dichte Fluix-Drahtrolle
+item.immersivewiring:wire_coil.quartz.name=Quartzfaser-Drahtrolle
+item.immersivewiring:wire_coil.refined.name=Refined-Fiber-Drahtrolle
+
+tile.immersivewiring:coil_block.0.name=Fluixspule
+tile.immersivewiring:coil_block.1.name=Dichte Fluixspule
+tile.immersivewiring:coil_block.2.name=Quartzfaserspule
+tile.immersivewiring:coil_block.3.name=Refined-Fiberspule
+tile.immersivewiring:transformer_fluix.0.name=Fluixtransformator
+tile.immersivewiring:transformer_fluix.1.name=Dichter Fluixtransforator
+tile.immersivewiring:relay_fluix.0.name=Fluixdrahtrelais
+tile.immersivewiring:relay_fluix.1.name=Dichtes Fluixdrahtrelais
+tile.immersivewiring:connector_quartz.name=Quartzfaserverbinder
+tile.immersivewiring:transformer_refined.name=Refined-Transformator
+tile.immersivewiring:relay_refined.name=Refined-Relais
+
+itemGroup.immersivewiring=Immersive Cables

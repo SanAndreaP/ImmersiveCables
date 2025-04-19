@@ -14,7 +14,7 @@ public final class ICConstants
     static final String COMPAT_APPLIEDENERGISTICS = "appliedenergistics2";
     static final String COMPAT_REFINEDSTORAGE = "refinedstorage";
 
-    public static final String ID = "immersivecables";
+    public static final String ID = "immersivewiring";
     public static final Logger LOG = LogManager.getLogger(ID);
     public static final String VERSION = "1.3.2";
     public static final String NAME = "Immersive Wiring";

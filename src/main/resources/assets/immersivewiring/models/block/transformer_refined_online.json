@@ -1,0 +1,11 @@
+{
+  "parent": "immersivewiring:block/transformer_refined_offline",
+  "textures": {
+    "base_side": "immersivewiring:blocks/transformer_refined_side_online",
+    "base_top": "immersivewiring:blocks/transformer_refined_top",
+    "base_bottom": "immersivewiring:blocks/transformer_refined_bottom",
+    "rod": "immersivewiring:blocks/relay_refined",
+    "particle": "immersivewiring:blocks/transformer_refined_top",
+    "base_side_glow": "immersivewiring:blocks/transformer_refined_side_online_glow"
+  }
+}
