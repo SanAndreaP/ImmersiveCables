@@ -1,0 +1,19 @@
+item.immersivecables:wire_coil.fluix.name=Bobine de fil en fluix
+item.immersivecables:wire_coil.fluix_dense.name=Bobine de fil en fluix dense
+item.immersivecables:wire_coil.quartz.name=Bobine de fil en fibre de quartz
+item.immersivecables:wire_coil.refined.name=Bobine de fil en fibre raffinée
+
+tile.immersivecables:coil_block.0.name=Bloc de bobine en fluix
+tile.immersivecables:coil_block.1.name=Bloc de bobine en fluix dense
+tile.immersivecables:coil_block.2.name=Bloc de bobine en fibre de quartz
+tile.immersivecables:coil_block.3.name=Bloc de bobine en fibre raffinée
+tile.immersivecables:transformer_fluix.0.name=Transformateur en fluix
+tile.immersivecables:transformer_fluix.1.name=Transformateur en fluix dense
+tile.immersivecables:transformer_fluix.name=Connecteur en fibre de quartz
+tile.immersivecables:relay_fluix.0.name=Relais de fil en fluix
+tile.immersivecables:relay_fluix.1.name=Relais de fil en fluix dense
+tile.immersivecables:connector_quartz.name=Connecteur en fibre de quartz
+tile.immersivecables:transformer_refined.name=Transformateur raffiné
+tile.immersivecables:relay_refined.name=Relais raffiné
+
+itemGroup.immersivecables=Immersive Cables
